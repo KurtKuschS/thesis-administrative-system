@@ -1,0 +1,419 @@
+@media (max-width: 992px) {
+    .login-box {
+        padding: 1rem;
+        width: 95%;
+    }
+
+    form input,
+    form button {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+
+    .navbar-menu {
+        position: fixed;
+        top: 60px;
+        left: -100%;
+        width: 80%;
+        height: calc(100vh - 60px);
+        background-color: var(--primary-color);
+        flex-direction: column;
+        transition: all 0.3s ease;
+        padding-top: 1rem;
+        overflow-y: auto;
+    }
+
+    .navbar-menu.active {
+        left: 0;
+    }
+
+    .navbar-menu li {
+        width: 100%;
+    }
+
+    .navbar-menu li a {
+        padding: 1rem 1.5rem;
+        justify-content: flex-start;
+    }
+
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        display: none;
+        box-shadow: none;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .dropdown-menu.active {
+        display: block;
+    }
+
+    .dropdown-menu li a {
+        padding-left: 2.5rem;
+    }
+
+    .navbar-toggle {
+        display: block;
+    }
+
+    /* Ocultar el menú normal en móvil */
+    .navbar-menu:not(.active) {
+        display: none;
+    }
+}
+
+/* Asegurar que el contenido no quede detrás del navbar */
+
+
+:root {
+    --primary-color: #000000;
+    /* Negro */
+    --secondary-color: #BEBEBE;
+    /* Gris claro */
+    --accent-color: #D4A373;
+    /* Beige/Dorado */
+    --background-color: #F5F5F5;
+    /* Fondo general */
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #d4a373);
+    color: var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* Asegura que el cuerpo ocupa toda la altura de la ventana */
+}
+
+/* Login Container */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.logo {
+    max-width: 150px !important;
+    /* Asegura un ancho máximo */
+    height: auto !important;
+    /* Mantiene las proporciones */
+    margin: 0 auto !important;
+    /* Centra el logo */
+    display: block !important;
+}
+
+
+/* Login Box */
+.login-box {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    /* Cambiado de 300px */
+    max-width: 400px;
+    /* Limita el tamaño máximo */
+    margin: 0 auto;
+    /* Centra la caja */
+}
+
+
+h1 {
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+/* Form Styles */
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-color: var(--accent-color);
+    outline: none;
+    background-color: #fefefe;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+form button {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background-color: var(--secondary-color);
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 1rem;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    color: #333;
+}
+
+.register-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 10px 15px;
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s;
+    text-align: center;
+}
+
+.register-button:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* Contenedor Principal */
+.dashboard-container {
+    padding: 2rem 1rem;
+    /* Asegura espacio adecuado */
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    position: relative;
+    /* Para evitar conflictos con elementos fijos */
+    margin-top: 150px;
+    /* Deja espacio suficiente debajo del menú fijo */
+}
+
+/* Secciones */
+section {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1rem;
+}
+
+/* Resumen */
+.summary-item {
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.summary-item h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.summary-item p {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+/* Accesos Rápidos */
+.access-item {
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.access-item button {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.access-item button:hover {
+    background-color: var(--secondary-color);
+}
+
+/* Notificaciones */
+#notifications p {
+    color: var(--primary-color);
+    font-size: 1rem;
+}
+
+/* Menú de Navegación */
+
+.navbar {
+    color: var(--text-light);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 60px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.brand-name {
+    margin-left: 0.5rem;
+    color: var(--accent-color);
+}
+
+/* Menú principal */
+.navbar-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-menu li {
+    position: relative;
+}
+
+.navbar-menu li a {
+    color: var(--text-light);
+    text-decoration: none;
+    padding: 0.8rem 1rem;
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.navbar-menu li a:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+.navbar-menu li a i {
+    margin-right: 8px;
+    font-size: 1rem;
+}
+
+/* Menú desplegable */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 200px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1001;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+}
+
+.dropdown-menu li a {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Botón toggle para móviles */
+.navbar-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table thead tr {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: left;
+}
+
+table th,
+table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions a,
+.actions button {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.actions a {
+    background-color: var(--accent-color);
+}
+
+.actions button {
+    background-color: red;
+}
+
+.actions button:hover {
+    background-color: darkred;
+}
